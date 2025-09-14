@@ -1,0 +1,772 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+@font-face {
+  font-family: "Graphik LC TT";
+  src: url("../fonts/GraphikLCG-Regular.ttf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Graphik LC TT";
+  src: url("../fonts/GraphikLCG-Semibold.ttf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Regular.ttf");
+  font-weight: 400;
+}
+
+header {
+  border-bottom: 1px solid #ccc;
+}
+
+.nav_wrap {
+  max-width: 1290px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.navigation {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  display: block;
+}
+
+.logo {
+  margin-right: 50px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+li {
+  list-style: none;
+}
+
+nav ul li:not(:first-child) {
+  margin-left: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  font-family: "Graphik LC TT";
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #000;
+  transition: all 0.2s linear;
+}
+
+nav a:hover {
+  color: #ff6336;
+}
+
+.nav_btns {
+  display: flex;
+}
+
+.btn {
+  font-family: "Graphik LC TT";
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1.6rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.1s ease-in-out;
+}
+
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.white_btn {
+  padding: 12px 35px;
+  background-color: #fff;
+  border: 1px solid #808080;
+}
+
+.try__btn {
+  color: #fff;
+  background-color: #ff6336;
+  padding: 13px 22px;
+  margin-left: 10px;
+  border: unset;
+}
+
+.demo {
+  max-width: 1290px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 130px 0 170px;
+  font-size: 0;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.demo_title {
+  font-family: "Graphik LC TT";
+  font-size: clamp(4.5rem, 8vw, 6.5rem);
+  font-weight: 600;
+  line-height: 1.07;
+  margin: 0;
+  max-width: 539px;
+  width: 100%;
+}
+
+.demo_text {
+  font-family: "Graphik LC TT";
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 50px 0px;
+  max-width: 470px;
+  width: 100%;
+}
+
+.free_trial_text {
+  display: block;
+  font-family: "Graphik LC TT";
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 25px;
+  margin-top: 25px;
+}
+
+.demo_info {
+  flex-shrink: 0;
+  max-width: 540px;
+  width: 100%;
+}
+
+.demo_img {
+  flex-grow: 1;
+  max-width: 750px;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  min-width: 300px;
+}
+
+.demo_info .try__btn {
+  padding: 20px 42px;
+  margin: 0 10px 0 0;
+}
+
+.demo_info .white_btn {
+  padding: 19px 28px;
+}
+
+.companies {
+  background-color: #ff9c7d;
+}
+
+.companies_info {
+  max-width: 1290px;
+  width: 100%;
+  padding: 108px 0 104px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  background-color: inherit;
+}
+
+.companies_title {
+  max-width: 720px;
+  width: 100%;
+  font-family: "Graphik LC TT";
+  font-size: clamp(4.5rem, 8vw, 5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.companies_logo {
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 103px;
+}
+
+.baenefits {
+  padding: 90px 0 150px;
+}
+
+.benefits_box {
+  margin: 0 auto;
+  max-width: 1290px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.benefits_box:not(:first-child) {
+  margin-top: 250px;
+}
+.benefits_box:nth-child(2n) {
+  flex-direction: row-reverse;
+}
+
+.benefits_title {
+  max-width: 493px;
+  width: 100%;
+  font-family: "Graphik LC TT";
+  font-size: clamp(2rem, 4vw, 5rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.benefits_text {
+  max-width: 490px;
+  width: 100%;
+  font-family: "Graphik LC TT";
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 30px 0;
+}
+
+.benefits_text a {
+  color: #000;
+}
+
+.benefits_start_link {
+  color: #000;
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s linear;
+}
+
+.benefits_start_link:hover {
+  color: #ff6336;
+}
+
+.benefits_box:nth-child(2) .benefits_title {
+  max-width: 380px;
+  width: 100%;
+}
+
+.benefits_box:nth-child(2) .benefits_text {
+  max-width: 450px;
+  width: 100%;
+}
+
+.benefits_box:nth-child(3) .benefits_title {
+  width: 100%;
+}
+
+.benefits_box:nth-child(3) .benefits_text,
+.benefits_box:nth-child(4) .benefits_text {
+  max-width: 520px;
+  width: 100%;
+}
+
+.benefits_box:nth-child(4) .benefits_title {
+  width: 100%;
+  max-width: 348px;
+}
+.picture_benefits img,
+.picture_benefits {
+  max-width: 100%;
+  height: auto;
+  width: auto;
+}
+
+.localize {
+  background-color: #fff8e4;
+}
+
+.localize__cont {
+  max-width: 1290px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 120px 40px 147px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.localize__card__wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 75px;
+}
+
+.localize__title {
+  font-family: "Graphik LC TT";
+  font-size: clamp(4.5rem, 8vw, 5rem);
+  font-weight: 600;
+  margin-bottom: 90px;
+}
+
+.localize__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 330px;
+  width: 100%;
+}
+
+.localize__card__title {
+  font-family: "Graphik LC TT";
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 23px 0;
+}
+
+.localize__card__text {
+  font-family: "Graphik LC TT";
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.38;
+  text-align: center;
+  width: 100%;
+}
+
+.localize__card:first-of-type .localize__card__text {
+  max-width: 303px;
+}
+
+.localize__card:nth-of-type(2) .localize__card__text {
+  max-width: 330px;
+}
+
+.localize__card:nth-of-type(3) .localize__card__text {
+  max-width: 281px;
+}
+.localize__card:nth-of-type(4) .localize__card__text {
+  max-width: 309px;
+}
+.localize__card:nth-of-type(5) .localize__card__text {
+  max-width: 310px;
+}
+.localize__card:last-of-type .localize__card__text {
+  max-width: 326px;
+}
+
+.boost__cont {
+  margin: 0 auto;
+  max-width: 1290px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 154px 0 187px;
+  align-items: center;
+}
+
+.boost__card__cont {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.boost__card {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.boost__title {
+  font-family: "Graphik LC TT";
+  font-size: clamp(4rem, 8vw, 5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 75px;
+}
+
+.boost__card__title {
+  font-family: "Graphik LC TT";
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.33;
+  margin: 49px 0px 34px;
+}
+
+.boost__card__text {
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  max-width: 407px;
+  width: 100%;
+}
+
+.boost__card a {
+  color: #000;
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.boost__img__wrap {
+  height: 201px;
+  display: flex;
+  align-items: center;
+}
+
+.revolut {
+  background-color: #c9e8f2;
+}
+
+.rev__cont {
+  max-width: 1290px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  padding: 53px 0 105px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.rev__quote p {
+  font-family: "Graphik LC TT";
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.33;
+  max-width: 900px;
+  width: 100%;
+}
+
+.rev__quote span {
+  font-family: "Roboto";
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.rev__quote footer {
+  margin-top: 23px;
+}
+
+.rev__quote footer cite {
+  display: block;
+  margin-top: 7px;
+}
+
+.rev__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.raiting__section {
+  background-color: #dabc98;
+}
+
+.raiting {
+  max-width: 1290px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.cake__cont {
+  display: inline-flex;
+  align-items: center;
+  gap: 67px;
+  border-right: 3px solid #a48d72;
+  padding-right: 124px;
+  flex-wrap: wrap;
+}
+
+.cake__title {
+  font-family: "Graphik LC TT";
+  font-size: 3.5rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.42;
+  max-width: 461px;
+  width: 100%;
+}
+
+.star__cont {
+  display: flex;
+  gap: 70px;
+  padding-right: 62px;
+  flex-wrap: wrap;
+}
+
+.star__wrap {
+  margin: 20px 0 14px;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+
+.star__wrap input {
+  display: none;
+}
+
+.star__card__text {
+  font-family: "Graphik LC TT";
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.75px;
+}
+
+.star__wrap label {
+  cursor: pointer;
+}
+
+.star {
+  fill: black;
+  transition: fill 0.3s;
+  transition: transform 0.5s;
+}
+
+.star__wrap label:not(:first-of-type) {
+  padding-right: 7px;
+}
+
+.star__wrap label:hover .star,
+.star__wrap label:hover ~ label .star {
+  fill: gold;
+  transform: scale(1.3);
+}
+
+.star__wrap input:checked ~ label .star {
+  fill: gold;
+}
+
+.tools {
+  max-width: 1290px;
+  width: 100%;
+  padding: 165px 0;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tools__title {
+  font-family: "Graphik LC TT";
+  font-size: clamp(4.5rem, 8vw, 6.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  max-width: 791px;
+  width: 100%;
+  text-align: center;
+}
+
+.tools__text {
+  text-align: center;
+  font-family: "Graphik LC TT";
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.2;
+  max-width: 539px;
+  width: 100%;
+}
+
+.tools__img {
+  margin: 25px 0 32px;
+  max-width: 100%;
+  height: auto;
+  width: auto;
+}
+
+.tools .try__btn {
+  margin: 0;
+  padding: 21px 21px;
+}
+
+.cta__wrap {
+  background-color: #ff9c7d;
+}
+
+.cta {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 0 160px;
+}
+
+.cta__title {
+  text-align: center;
+  font-family: "Graphik LC TT";
+  font-size: clamp(4.5rem, 8vw, 6.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  max-width: 784px;
+  width: 100%;
+}
+
+.cta__text {
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 400;
+  margin: 30px 0 54px;
+}
+
+.cta .try__btn {
+  background-color: #000;
+  margin: 0;
+  transition: all 0.5s ease;
+}
+
+.cta .try__btn:hover {
+  background-color: #ffffff;
+  color: #000;
+}
+
+.footer {
+  background-color: #eeeeee;
+  padding: 95px 0 43px;
+}
+
+.footer__info__section {
+  max-width: 1290px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 95px;
+  border-bottom: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.case {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 140px;
+}
+
+.case__title {
+  font-family: "Graphik LC TT";
+  font-size: 4rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.case__img {
+  margin: 28px 0 31px;
+}
+
+.case__text {
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 290px;
+  margin: 11px 0 15px;
+}
+
+.case__link {
+  color: #000;
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.case__link:hover {
+  color: #ff6336;
+}
+
+.footer__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 21px;
+  flex: 1;
+}
+
+.footer__info__title {
+  font-family: "Graphik LC TT";
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.footer__list__item + .footer__list__item {
+  margin-top: 15px;
+}
+
+.footer__list__link {
+  color: #000;
+  font-family: "Graphik LC TT";
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.footer__list__link:hover {
+  color: #ff6336;
+}
+
+.footer__brand {
+  padding: 48px 76px 0 0;
+  max-width: 1290px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer__brand__info {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.brand__info__text {
+  max-width: 300px;
+  width: 100%;
+  font-family: "Graphik LC TT";
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.copy__text {
+  font-family: "Graphik LC TT";
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.copy__text a {
+  color: #000;
+  text-decoration: none;
+}

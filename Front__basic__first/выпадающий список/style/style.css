@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navig {
+  background-color: rgb(53, 51, 51);
+  border-bottom: 5px solid rgb(77, 77, 226);
+}
+
+.list__nav {
+  list-style: none;
+  font-size: 0;
+}
+
+.nav__item {
+  display: inline-block;
+  position: relative;
+}
+
+.nav__link {
+  display: block;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: aliceblue;
+  padding: 20px 20px 20px 20px;
+  transition: all 0.2s linear;
+  font-size: 16px;
+  background-color: rgb(53, 51, 51);
+  font-family: "Roboto", sans-serif;
+}
+
+.nav__link:hover {
+  background-color: rgb(77, 77, 226);
+}
+
+.list__nav .list__nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.decor:hover {
+  background-color: rgb(115, 128, 249);
+}
+
+.nav__item:hover .list__nav {
+  visibility: visible;
+  opacity: 1;
+}
+
+.list__nav .list__nav .list__nav {
+  margin-top: 0;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.list__nav .list__nav :last-child {
+  transition: all 0.2s linear;
+}
+
+.list__nav .list__nav :last-child:hover .list__nav {
+  visibility: visible;
+  opacity: 1;
+}
+.decor {
+  text-transform: capitalize;
+  background-color: rgb(91, 91, 243);
+  width: 226px;
+  padding: 20px 0 20px 20px;
+}
+
+.decor::after {
+  content: "+";
+  margin-left: 120px;
+}
+
+.item__decor {
+  text-transform: capitalize;
+  background-color: rgb(91, 91, 243);
+  width: 226px;
+}
+
+.item__decor:hover {
+  background-color: rgb(115, 128, 249);
+}

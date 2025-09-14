@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <table>
+        <thead>       
+            <tr>
+                <th>Name</th>
+                <th>CSS</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Universal</strong> Selector</td>
+                <td><strong> *</strong></td>
+                <td>Select all elements</td>
+            </tr>
+            <tr>
+                <td><strong> Type</strong> Selector</td>
+                <td><strong> div</strong></td>
+                <td>Select elements of that type</td>
+            </tr>
+            <tr>
+                <td><strong> Class</strong> Selector</td>
+                <td><strong> .c </strong></td>
+                <td>Select elements with that class</td>
+            </tr>
+            <tr>
+                <td><strong> Id</strong> Selector</td>
+                <td><strong> #i</strong></td>
+                <td>Select elements with that id</td>
+            </tr>
+            <tr>
+                <td><strong> Descendant</strong> Selector</td>
+                <td><strong> div a</strong></td>
+                <td>Select elements that are
+                    descendants of the first
+                    element</td>
+            </tr>
+            <tr>
+                <td><strong> Direct Child</strong> Selector</td>
+                <td><strong> div > a</strong></td>
+                <td>Select elements that are direct
+                    children of the first element</td>
+            </tr>
+            <tr>
+                <td><strong> General Sibling</strong> Selector</td>
+                <td><strong> div ~ a</strong></td>
+                <td>Select elements that are
+                    siblings of the first element
+                    and come after the first
+                    element</td>
+            </tr>
+            <tr>
+                <td><strong> Adjacent Sibling</strong> Selector</td>
+                <td><strong> div + a</strong></td>
+                <td>Select elements that are
+                    siblings of the first element
+                    and come directly after the
+                    first element</td>
+            </tr>
+            <tr>
+                <td><strong> Has</strong> Attribute</td>
+                <td><strong> [a]</strong></td>
+                <td>Select elements that have that
+                    attribute</td>           
+            </tr>
+            <tr>
+                <td><strong> Exact</strong> Attribute</td>
+                <td><strong> [a=”1”]</strong></td>
+                <td>Select elements that have that
+                    attribute with exactly that
+                    value</td>           
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+    <div>
+        <p>color</p>
+        <p>color</p>
+        <p id="blue">color</p>
+        <p class="text">color</p>
+        <p class="one two">color</p>
+        <p id="black" style="color: red;">Color</p>
+        <h4>Color</h4>
+        <a href="#">Color</a>
+        <p>Color</p>
+        <p>Color</p>
+    </div>
+</body>
+</html>

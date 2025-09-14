@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+}
+
+.card{
+    text-align: center;
+    width: 200px;
+    overflow: hidden;
+    display: inline-block;
+    margin-right: 10px;
+}
+.card:first-child{
+    margin-left: 0;
+}
+.card:last-child{
+    margin-right: 0;
+}
+
+.text{
+    text-decoration: none;
+    display: block;
+    text-transform: uppercase;
+    color: rgb(176, 54, 225);
+    font-size: 20px;
+    margin: 10px 0 10px;
+}
+
+.card__btn{
+    display: block;
+    margin:0 auto 10px;
+    width: 130px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #f9f8f8;
+    cursor: pointer;
+    height: 60px;
+    text-align: center;
+    border: none;
+    background-size: 300% 100%;
+    border-radius: 50px;
+    -moz-transition: all .5s ease-in-out;
+    -o-transition: all .5s ease-in-out;
+    -webkit-transition: all .5s ease-in-out;
+    transition: all .5s ease-in-out;
+}
+
+.card__btn:hover{
+
+    background-position: 100% 0;
+    -moz-transition: all .5s ease-in-out;
+    -o-transition: all .5s ease-in-out;
+    -webkit-transition: all .5s ease-in-out;
+    transition: all .5s ease-in-out;
+}
+
+.card__btn:focus{
+    outline: none;
+}
+
+.card__btn.gradient{
+    background-image: linear-gradient(to right, #1489b9, #e22987, #149e19, #98250b);
+    box-shadow: 0 4px 15px 0 rgba(81, 82, 80, 0.75);
+}
+
+.card:nth-last-child(8){
+    margin-right: 0;
+}

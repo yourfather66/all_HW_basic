@@ -1,0 +1,795 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+@font-face {
+  font-family: "Graphik LC TT";
+  src: url("../fonts/GraphikLCG-Regular.ttf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Graphik LC TT";
+  src: url("../fonts/GraphikLCG-Semibold.ttf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Regular.ttf");
+  font-weight: 400;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #cccccc;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  width: 1290px;
+  padding: 25px 0;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+}
+
+.menu__list {
+  display: flex;
+  padding: 0;
+  margin-left: 51px;
+}
+
+.item__list {
+  list-style-type: none;
+}
+.nav__link {
+  text-decoration: none;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #000000;
+  transition: all 0.2s linear;
+}
+
+.white__btn {
+  width: 120px;
+  height: 45px;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  background: #ffffff;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 0;
+  line-height: 43px;
+  cursor: pointer;
+}
+
+.orange__btn {
+  background: #ff6336;
+  color: #ffffff;
+  width: 120px;
+  height: 45px;
+  border: 0;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 0;
+  line-height: 45px;
+  cursor: pointer;
+}
+
+.nav__btn {
+  font-size: 0;
+}
+
+.item__list:nth-child(2) {
+  margin: 0 57px;
+}
+
+.item__list:nth-child(4) {
+  margin: 0 49px 0 42px;
+}
+
+.nav__link:hover {
+  color: #ff6336;
+}
+
+.content__demo {
+  display: flex;
+  width: 1290px;
+  padding: 129px 0 172px 0;
+  justify-content: center;
+}
+
+.demo__info {
+  align-self: flex-start;
+  font-size: 0;
+}
+
+.demo__img {
+  align-self: flex-end;
+  width: calc(100% - 539px);
+}
+
+.demo__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 70px;
+  color: #000000;
+  width: 539px;
+  margin: 0;
+}
+
+.demo__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 35px;
+  color: #000000;
+  margin: 51px 0 50px 0;
+  width: 471px;
+}
+
+.try__all {
+  display: block;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  color: #000000;
+  margin-top: 25px;
+}
+
+.demo__btn {
+  width: 160px;
+  height: 60px;
+  line-height: 58px;
+}
+
+.orange__btn + .white__btn {
+  margin-left: 10px;
+}
+
+.cont__demo {
+  display: flex;
+  justify-content: center;
+}
+
+.white__btn + .orange__btn {
+  margin-left: 10px;
+}
+
+.cont__companies {
+  background: #ff9c7d;
+  display: flex;
+  justify-content: center;
+}
+
+.companies__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 60px;
+  text-align: center;
+  color: #000000;
+  width: 720px;
+}
+
+.companies {
+  width: 1290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 108px 0 105px 0;
+}
+.companies__name {
+  display: flex;
+  align-items: center;
+  margin-top: 70px;
+}
+
+.img__companies + .img__companies {
+  margin-left: 103px;
+}
+
+.cont__benefits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 90px 0 150px 0;
+}
+
+.benefits {
+  width: 1290px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.benefits__padd {
+  padding-right: 70px;
+}
+
+.benefits__box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.benefits__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 60px;
+  color: #000000;
+}
+
+.benefits__title_control {
+  width: 493px;
+}
+
+.benefits__title_less {
+  width: 348px;
+}
+
+.benefits__title_shorten {
+  width: 379px;
+}
+
+.benefits__text_less_ensure {
+  width: 520px;
+}
+
+.benefits__text_shorten {
+  width: 450px;
+}
+
+.benefits__text_control {
+  width: 491px;
+}
+
+.benefits__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000000;
+  margin: 30px 0;
+}
+
+.benefits__link {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000;
+  text-decoration: none;
+}
+
+.benefits__reverse {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.benefits + .benefits {
+  margin-top: 250px;
+}
+
+.cont__localize {
+  display: flex;
+  justify-content: center;
+  background: #fff8e4;
+}
+
+.localize {
+  width: 1290px;
+  padding: 120px 0 147px 0;
+}
+
+.localize__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 60px;
+  text-align: center;
+  color: #000000;
+}
+
+.local__title__card {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 35px;
+  text-align: center;
+  color: #000000;
+  margin: 23px 0;
+}
+
+.local__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  text-align: center;
+  color: #000000;
+  width: 325px;
+}
+
+.link__correct {
+  color: #000;
+}
+
+.localize__card__box {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 79px;
+}
+
+.local__card {
+  width: 33.3%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.local__card:nth-last-child(-n + 3) {
+  margin-top: 75px;
+}
+
+.boost {
+  display: flex;
+  justify-content: center;
+}
+
+.boost__cont {
+  width: 1290px;
+  padding: 154px 0 187px 0;
+}
+
+.boost-card {
+  font-size: 0;
+}
+
+.boost-card__cont {
+  display: flex;
+  align-items: center;
+  margin-top: 75px;
+}
+
+.boost__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 50px;
+  line-height: 60px;
+  color: #000000;
+}
+
+.boost-card__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 40px;
+  color: #000000;
+}
+
+.boost-card__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000000;
+  margin-bottom: 25px;
+  width: 407px;
+}
+
+.boost-card__link {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  text-decoration-line: underline;
+  color: #000000;
+}
+
+.managers {
+  margin: 49px 0 34px 0;
+}
+
+.developers {
+  margin: 49px 0 34px 0;
+}
+
+.translators {
+  margin: 49px 0 34px 0;
+}
+
+.boost-card + .boost-card {
+  margin-left: 31px;
+}
+
+.boost-card_start {
+  align-self: flex-start;
+}
+
+.boost-card__img {
+  height: 201px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.boost-card__top {
+  align-self: flex-start;
+}
+
+.quote {
+  background-color: #c9e8f2;
+  display: flex;
+  justify-content: center;
+}
+
+.quote__cont {
+  width: 1290px;
+  padding: 53px 0 105px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.quote__cont_box {
+  padding-top: 10px;
+}
+
+.quote__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 40px;
+  color: #000000;
+  width: 900px;
+}
+
+.quote__text_author {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  color: #000000;
+  margin: 23px 0 7px 0;
+}
+
+.quote__cont_box {
+  display: flex;
+  flex-direction: column;
+}
+
+.quote_img {
+  width: 115px;
+  height: 25px;
+}
+
+.cake {
+  display: flex;
+  justify-content: center;
+  background-color: #dabc98;
+}
+
+.cake__cont {
+  display: flex;
+  align-items: center;
+  width: 1290px;
+  padding: 80px 0 84px 0;
+}
+
+.cake__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 50px;
+  color: #000000;
+  width: 461px;
+  margin: 0 124px 0 67px;
+}
+
+.cake-card__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0.75px;
+  color: #000000;
+}
+
+.cake-card {
+  border-left: 1px solid #000;
+  display: flex;
+  align-items: center;
+  padding: 30px 0 23px 71px;
+}
+
+.cake-card__box + .cake-card__box {
+  margin-left: 71px;
+}
+
+.cake-card__box_star {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  margin: 20px 0 15px 0;
+}
+
+.star {
+  fill: #000;
+  cursor: pointer;
+}
+
+.star:hover,
+.star:hover ~ .star {
+  fill: yellow;
+}
+
+.star + .star {
+  margin-right: 7px;
+}
+
+.integrations {
+  display: flex;
+  justify-content: center;
+}
+
+.integrations__cont {
+  width: 1290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 165px 0 162px 0;
+}
+
+.integrations__btn {
+  width: 193px;
+  height: 60px;
+}
+
+.integrations__img {
+  margin: 25px 0 32px 0;
+}
+
+.integrations__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 30px;
+  text-align: center;
+  color: #000000;
+  width: 539px;
+}
+
+.integrations__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 75px;
+  text-align: center;
+  color: #000000;
+  width: 791px;
+}
+
+.touted {
+  display: flex;
+  justify-content: center;
+  background-color: #ff9c7d;
+}
+
+.touted__cont {
+  width: 1290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 119px 0 161px 0;
+}
+
+.touted__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 75px;
+  text-align: center;
+  color: #000000;
+  width: 784px;
+}
+
+.touted__text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+  color: #000000;
+  margin: 29px 0 54px 0;
+}
+
+.touted__btn {
+  background-color: #000;
+  line-height: 60px;
+  width: 160px;
+  height: 60px;
+}
+
+.footer {
+  background-color: #eee;
+  display: flex;
+  justify-content: center;
+}
+
+.footer__cont {
+  width: 1290px;
+  display: flex;
+  justify-content: flex-start;
+  padding: 92px 0 95px 0;
+  border-bottom: 1px solid #000;
+}
+
+.footer__bike {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer__bike_text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000000;
+  width: 290px;
+  margin: 11px 0 15px 0;
+}
+
+.footer-box {
+  display: inline-block;
+  padding-top: 5px;
+  font-size: 0;
+}
+
+.footer-box__link {
+  text-decoration: none;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.footer-box__list {
+  list-style-type: none;
+}
+
+.footer-box__title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 25px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.footer__bike_link {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #000000;
+  text-decoration: none;
+}
+
+.footer__bike_title {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 50px;
+  color: #000000;
+}
+
+.footer-box__marg_prod {
+  margin: 0 109px 0 140px;
+}
+
+.footer-box__marg_comp {
+  margin: 0 62px 0 51px;
+}
+
+.footer__bike_img {
+  margin: 28px 0 31px 0;
+}
+
+.footer-box ul li:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.footer-box__legal_padd {
+  width: 176px;
+}
+
+.foot__bott {
+  background-color: #eee;
+  display: flex;
+  justify-content: center;
+}
+
+.foot__bott_cont {
+  width: 1290px;
+  display: flex;
+  justify-content: space-between;
+  padding: 52px 76px 43px 0;
+}
+
+.foot__bott__logo_text {
+  width: 301px;
+  margin: 0 0 0 14px;
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.foot__bott_logo {
+  display: flex;
+  align-items: flex-start;
+}
+
+.foot__bott_year {
+  display: flex;
+  flex-direction: column;
+}
+
+.foot__bott_year_text {
+  font-family: "Graphik LC TT";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 15px;
+  color: #000000;
+}

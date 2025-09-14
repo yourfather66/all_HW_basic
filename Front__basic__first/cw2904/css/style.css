@@ -1,0 +1,94 @@
+p{
+    color: aqua;
+}
+
+p:first-child{
+    color: brown;
+}
+
+p:last-child{
+    color: rgb(227, 227, 24);
+}
+.one{
+    color: darksalmon;
+}
+
+.text{
+    color: darkseagreen;
+}
+
+#blue{
+    color: blue;
+}
+
+#black{
+    color: black;
+}
+
+.one.two{
+    color: lawngreen;
+}
+
+[href]{
+    color: darkorange;
+}
+
+h4{
+    color: mediumspringgreen;
+}
+
+p:nth-child(9n){
+    color: hotpink;
+}
+   
+table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    border: 3px solid purple;
+}
+ 
+thead{
+    text-align: left;
+    color: rgb(152, 35, 160);
+    border: 2px solid purple
+}
+  
+  thead th:nth-child(1){
+    width: 5%;
+    font-family: 'Rock Salt', cursive;
+}
+  
+thead th:nth-child(2) {
+    width: 10%;
+    font-family: 'Rock Salt', cursive;
+}
+  
+thead th:nth-child(3) {
+    width: 15%;
+    font-family: 'Rock Salt', cursive;
+}
+  
+thead th:nth-child(4) {
+    width: 35%;
+    font-family: 'Rock Salt', cursive;
+}
+  
+th, td {
+    padding: 10px;
+}
+
+tr:nth-child(odd){
+  background: rgb(235, 162, 201);
+}
+
+tr:nth-child(even){
+  background-color: rgb(233, 208, 221);
+}
+
+hr{
+  color: rgb(68, 11, 65);
+  border: none;
+  background-color: rgb(115, 66, 106);
+  height: 2px
+}
